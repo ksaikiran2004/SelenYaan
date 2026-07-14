@@ -1,0 +1,8 @@
+# Block AI from indexing massive satellite matrices
+data/
+*.tif
+*.img
+
+# Block AI from reading the Python backend engine
+selenyaan_env/
+__pycache__/
